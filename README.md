@@ -64,7 +64,4 @@ Symphonetics maintains strict license separation across repositories to allow ad
     
 *   **Subsequent Console Architectures:** Extending static analysis tooling (`ghidra-xtensa-flix`) to support Tensilica Xtensa FLIX and HiFi VLIW audio DSP firmware, with the goal of applying the same hardware-to-emulator verification methodology to later console generations.
     
-
-````
-
 ---
