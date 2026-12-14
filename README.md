@@ -1,6 +1,6 @@
 # Symphonetics
 
-**Symphonetics** is an open-source research organization dedicated to hardware-verified digital audio acquisition, clean-room DSP modeling, and software preservation for video game console architectures.
+[**Symphonetics** is an open-source research organization](https://symphonetics.org) dedicated to hardware-verified digital audio acquisition, clean-room DSP modeling, and software preservation for video game console architectures.
 
 Emulation of legacy audio processors has historically relied on subjective listening tests and ad-hoc debugging. Symphonetics develops standardized stimulus suites, deterministic capture interfaces, and automated signal-analysis tools so that emulated audio pipelines can be measured directly against retail silicon.
 
@@ -35,7 +35,7 @@ flowchart LR
     EMU --> CAP
     CAP --> DAQ
     EXT --> DAQ
-````
+```
 
 Deterministic stimulus binaries drive both retail hardware and target emulators through identical audio states. Captured waveforms and timing telemetry are then aligned and evaluated against hardware baselines using standardized signal metrics.
 
@@ -49,6 +49,7 @@ Deterministic stimulus binaries drive both retail hardware and target emulators 
 | Symphony-Xbox-Probe | Hardware & Emulator Stimulus | Original Xbox (MCPX)   | GPL-2.0  | Scaffolding |
 | Xemu-Symphony       | Reference Emulator Fork      | Original Xbox (MCPX)   | GPL-2.0  | Active      |
 | ghidra-xtensa-flix  | Binary Analysis Extension    | Xtensa FLIX / HiFi DSP | Upstream | Scaffolding |
+
 ## Licensing Policy
 
 Symphonetics maintains strict license separation across repositories to allow adoption by any preservation or emulation project without legal conflict:
